@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><div class="dashboard">
+
+    <header class="header">
+        <div>
+            <p class="subtitle">STUDENT PRODUCTIVITY</p>
+            <h1>My Task Manager</h1>
+            <p class="description">Organize your work. Achieve your goals.</p>
+        </div>
+        <div class="header-icon">✓</div>
+    </header>
+
+    <section class="welcome-card">
+        <h2>Welcome Back! 👋</h2>
+        <p>Stay focused and complete your tasks one step at a time.</p>
+    </section>
+
+    <section class="task-section">
+
+        <div class="section-heading">
+            <h2>My Tasks</h2>
+            <span class="task-label">TASK MANAGER</span>
+        </div>
+
+        <div class="input-card">
+            <div class="stats-container"><div class="stat-card">
+    <h3>Total Tasks</h3>
+    <p id="totalTasks">0</p>
+</div>
+
+<div class="stat-card">
+    <h3>Completed</h3>
+    <p id="completedTasks">0</p>
+</div>
+
+<div class="stat-card">
+    <h3>Progress</h3>
+    <p id="progressText">0%</p>
+</div>
+
+</div><div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What do you need to do today?"
+            >
+
+            <button type="button" class="add-btn" onclick="addTask()">
+                + Add Task
+            </button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </section>
+
+    <footer>
+        <p>Stay productive. Keep moving forward. 🚀</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
